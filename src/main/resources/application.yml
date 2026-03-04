@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3307/uniclub10
+    username: root
+    password: admin123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+
+secret-key:
+  jwt: XrCv0BicKPMCBxh8UQEv65bMrWxfCzLzxea+uSs70hA=
+
+upload:
+  image: C:\Users\ACER\OneDrive\Máy tính\upload>
+
